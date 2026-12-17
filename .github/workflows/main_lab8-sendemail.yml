@@ -50,4 +50,4 @@ jobs:
           app-name: 'lab8-SendEmail'
           slot-name: 'Production'
           package: '*.war'
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_06B3C30BA6E541398D682D042210F92E }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_B12CD59EB5DA4821B32033C8955C5BC3 }}
